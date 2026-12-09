@@ -26,8 +26,8 @@ DEFAULT_CONFIG = {
     "dimensions": {
         "parallel": {"label": "并行", "unit": "件", "ref": 10, "weight": 20, "color": "#E54D42"},
         "workstreams": {"label": "战线", "unit": "条", "ref": 10, "weight": 10, "color": "#3B71F7"},
-        "deliverables": {"label": "交付", "unit": "件", "ref": 50, "weight": 15, "color": "#389E4C"},
-        "changes": {"label": "变更", "unit": "次", "ref": 20, "weight": 15, "color": "#7C3AED"},
+        "deliverables": {"label": "交付", "unit": "件", "ref": 50, "weight": 20, "color": "#389E4C"},
+        "changes": {"label": "变更", "unit": "次", "ref": 20, "weight": 20, "color": "#7C3AED"},
         "tokens": {"label": "机器", "unit": "亿", "ref": 8.0, "weight": 20, "color": "#A36A14"},
         "interactions": {"label": "交互", "unit": "次", "ref": 5000, "weight": 10, "color": "#26625E"},
     },
