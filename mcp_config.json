@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai-daily-pulse": {
+      "command": "bash",
+      "args": [
+        "${PLUGIN_ROOT}/bin/start-server.sh",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

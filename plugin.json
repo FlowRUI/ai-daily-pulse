@@ -1,0 +1,14 @@
+{
+  "name": "ai-daily-pulse",
+  "displayName": "今日有多忙 · AI 工作量化",
+  "version": "1.0.0",
+  "description": "每天自动量化汇总本机各绑定 AI 工具（Antigravity、Codex、Claude Code）的工作量与六维忙碌指数（并行/战线/交付/变更/机器 Token/交互），提供侧边栏与全屏可视化看板、每日个人复盘总结与离线 HTML 导出。",
+  "homepage": "https://github.com/FlowRUI/ai-daily-pulse",
+  "repository": "https://github.com/FlowRUI/ai-daily-pulse",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开今天有多忙看板，帮我量化并总结今天的 AI 工作",
+    "对比我最近 7 天在 Codex、Antigravity 和 Claude Code 的工作量趋势",
+    "生成今天的个人 AI 复盘总结并导出成可分享的独立 HTML 页面"
+  ]
+}
